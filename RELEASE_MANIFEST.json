@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "fm_nctr_model.pth",
+      "run": "fm_nctr",
+      "sha256": "0b1caca9fa2e939a8542cf8539006c43d06d8d891adb3a4eb90f535f61d07e39",
+      "mb": 5.8
+    }
+  ]
+}
