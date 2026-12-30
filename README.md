@@ -10,7 +10,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| NCTR | `representation.local_feature_matching` | supervised (synthetic homographies) | from_scratch, S budget | pass | 0.782 | 3 / 3 |
+| NCTR | `representation.local_feature_matching` | supervised (synthetic homographies) | from_scratch, S budget | pass | 0.782 | 5 / 5 |
 
 ## Method
 
@@ -31,8 +31,10 @@ Value: F1 of the matches (3 px) on up to 256 SIFT points per image.
 | 777 | `fm_nctr` | 0.782 | 0.729 | 0.729 | 0.757 -> 0.296 | pass |
 | 778 | `fm_nctr_s778` | 0.784 | 0.729 | 0.729 | 0.764 -> 0.296 | pass |
 | 779 | `fm_nctr_s779` | 0.783 | 0.729 | 0.729 | 0.766 -> 0.294 | pass |
+| 780 | `fm_nctr_s780` | 0.782 | 0.729 | 0.729 | 0.737 -> 0.294 | pass |
+| 781 | `fm_nctr_s781` | 0.781 | 0.729 | 0.729 | 0.748 -> 0.290 | pass |
 
-All 3 finished seeds: mean 0.783, range 0.782 - 0.784 (failed runs included).
+All 5 finished seeds: mean 0.782, range 0.781 - 0.784 (failed runs included).
 
 ![training loss](curve.png)
 
